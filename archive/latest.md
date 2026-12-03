@@ -1,74 +1,94 @@
-# F1 素材摘要 · 2026-12-02 21:49
+# F1 素材摘要 · 2026-12-04 02:00
 
 
 ## fia-decisions
 
-- [2026 abu dhabi grand prix - timetable v2](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_timetable_v2.pdf) （正文 14820 字）
-- [2026 abu dhabi grand prix - competition notes - pirelli preview](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_pirelli_preview.pdf) （正文 7268 字）
-- [2026 abu dhabi grand prix - competition visa](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_visa.pdf) （正文 20402 字）
+- [2026 abu dhabi grand prix - power unit information v2](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf) （正文 7568 字）
+- [2026 abu dhabi grand prix - competition notes - circuit map pit lane drawing emergency exits map and red zone](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf) （正文 21405 字）
+- [2026 abu dhabi grand prix - race directors competition notes](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_directors_competition_notes.pdf) （正文 15207 字）
+- [2026 abu dhabi grand prix - car display procedure](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_display_procedure.pdf) （正文 2324 字）
+- [2026 abu dhabi grand prix - power unit information](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information.pdf) （正文 7558 字）
+- [2026 abu dhabi grand prix - post-race checks on car numbers 27 and 05 2026 qatar gp](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_post-race_checks_on_car_numbers_27_and_05_2026_qatar_gp.pdf) （正文 960 字）
 
 ## fia-news
 
-- [F1 - 2026 Abu Dhabi Grand Prix Preview](https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-preview) 
-- [F1 - 2026 Abu Dhabi GP Schedule of Press Conferences](https://www.fia.com/news/f1-2026-abu-dhabi-gp-schedule-press-conferences) 
-- [Milestone moment as Formula Regional Asian Championship Certified by FIA returns for 2027](https://www.fia.com/news/milestone-moment-formula-regional-asian-championship-certified-fia-returns-2027) 
+- [F1 - 2026 Abu Dhabi Grand Prix - Thursday Press Conference Transcript](https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript) 
+- [FIA to Unite Global Motor Sport and Mobility Leaders in Shanghai for Landmark End-of-Year Gathering and Celebration](https://www.fia.com/news/fia-unite-global-motor-sport-and-mobility-leaders-shanghai-landmark-end-year-gathering-and) 
 
 ## f1-latest
 
-- [5 storylines we're excited about ahead of the Abu Dhabi GP](https://www.formula1.com/en/latest/article/its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-abu-dhabi-grand-prix.7idZLuUVfFCCzWmXc6yI8F) 
-- [What tyres will the teams have for the Abu Dhabi Grand Prix?](https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7) 
-- [What is the weather forecast for the Abu Dhabi Grand Prix?](https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT) 
-- [How to stream the 2026 Abu Dhabi Grand Prix on F1 TV Premium](https://www.formula1.com/en/latest/article/how-to-stream-the-formula-1-2026-abu-dhabi-grand-prix-on-f1-tv-premium.7LHc1zWGr0nP9nsgG3Iz97) 
-- [Slater to drive for Audi in Abu Dhabi post-season test](https://www.formula1.com/en/latest/article/slater-to-drive-for-audi-in-abu-dhabi-post-season-test.vpzPMVWHL9FedzM0uZF9m) 
-- [The 5 drivers to back in Qualifying in Abu Dhabi](https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-qualify-fastest-in-abu-dhabi.tUIp2YekalE5Y1oEOsaxk) 
-- [The 5 drivers most likely to win in Abu Dhabi](https://www.formula1.com/en/latest/article/the-5-drivers-most-likely-to-win-the-abu-dhabi-grand-prix-according-to-the-betting-markets.5hDRHzIBhkz1oEoyKM5Jbx) 
-- [What time is the 2026 Abu Dhabi GP and how can I watch it?](https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7) 
-- [Was Antonelli’s offer to give up Qatar win for Russell genuine?](https://www.formula1.com/en/latest/article/was-antonellis-offer-to-give-up-qatar-win-for-russell-genuine.1nSmW55966lY1BdnEYxB3i) 
-- [5 unusual ways an F1 driver missed out on victory](https://www.formula1.com/en/latest/article/from-a-loose-camera-to-flicking-the-wrong-switch-5-unusual-ways-an-f1-driver-missed-out-on-victory.7KTTXuirHDh4urjwmMCJj7) 
+- [The state of play in F2 as title-deciding weekend awaits](https://www.formula1.com/en/latest/article/the-state-of-play-in-f2-as-title-deciding-abu-dhabi-weekend-awaits.1E5WTqCbAguTwOMaiGrFAU) 
+- [Inside the F1 drivers' end-of-season dinner](https://www.formula1.com/en/latest/article/inside-the-f1-drivers-dinner-that-became-a-season-ending-tradition-from-lewis-hamiltons-idea-to-george-russell-being-pranked.2r4TH6PIj8CC7I1ykWY2Rk) 
+- [All the stories that got the Abu Dhabi paddock talking](https://www.formula1.com/en/latest/article/all-the-stories-that-got-the-abu-dhabi-paddock-talking.36GggklnmQf0MbGE3T8d0D) 
+- [Russell ‘can’t wait for this year to be over’](https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj) 
+- [Hadjar confident of being ‘back in the mix’ in Abu Dhabi](https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4) 
+- ['Everything is very clear' on Ferrari team orders – Leclerc](https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq) 
+- [Abu Dhabi a 'different story compared to Qatar' – Antonelli](https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp) 
+- [Norris explains why 2026 feels like his ‘best year in F1’](https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn) 
+- ['Hope we can be more in the fight' in Abu Dhabi – Verstappen](https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna) 
+- [Hamilton explains Ferrari stance on team orders after Qatar](https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT) 
+- [Stroll confident that he’ll be fit to race in Abu Dhabi](https://www.formula1.com/en/latest/article/stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1.3ObsIm2uSrERjAEkdaN0NV) 
+- [What could shake up the Abu Dhabi betting markets?](https://www.formula1.com/en/latest/article/what-could-turn-the-race-on-its-head-during-the-abu-dhabi-grand-prix.6npxk6FyjWchXNSeYN3reh) 
+- [Best value early bets for the Abu Dhabi Grand Prix](https://www.formula1.com/en/latest/article/best-value-early-bets-to-consider-for-the-abu-dhabi-grand-prix.4vjiv518A8VOKZagULGsiK) 
+- [Our early Bet Builder for the Abu Dhabi Grand Prix](https://www.formula1.com/en/latest/article/our-early-bet-builder-selections-for-the-abu-dhabi-grand-prix.43cPWMK7gOy49DhdbUdcxo) 
+- [Facts, stats and trivia ahead of the 2026 Abu Dhabi GP](https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf) 
+- [AS IT HAPPENED: Build-up ahead of the Abu Dhabi Grand Prix](https://www.formula1.com/en/latest/article/live-coverage-thursday-build-up-in-abu-dhabi-2026.6tLBYQYt6UrI9AxJrU4mLh) 
 
 ## the-race
 
-- [Ferrari might regret its last 2026 F1 upgrade](https://www.the-race.com/formula-1/ferrari-might-regret-final-2026-f1-upgrade/) 
-- [Cadillac to run Drugovich and Zhou - not Herta - in F1 test](https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/) 
-- [Cadillac given key headstart for first F1 engine](https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/) 
-- [Eight things we learned from day one of MotoGP 2027](https://www.the-race.com/motogp/eight-things-we-learned-from-day-one-of-motogp-2027/) 
-- [Alex Albon marries longtime partner Muni 'Lily' He](https://www.the-race.com/extra/alex-albon-marries-longtime-partner-muni-lily-he/) 
-- [What this major Liberty change really means for F1](https://www.the-race.com/business/what-this-major-liberty-change-really-means-for-f1/) 
-- [Quartararo tops MotoGP 2027 test on his Honda debut](https://www.the-race.com/motogp/quartararo-tops-motogp-2027-test-on-his-honda-debut/) 
+- [What we learned on Thursday at F1's Abu Dhabi GP](https://www.the-race.com/formula-1/what-we-learned-on-thursday-at-f1s-abu-dhabi-gp/) 
+- [Leclerc walks back Hamilton rules criticism - but what's next?](https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/) 
+- [Antonelli's Nurburgring 24 plan explained (and Verstappen's view)](https://www.the-race.com/formula-1/what-antonellis-revealed-about-dream-nurburgring-race-with-verstappen/) 
+- [Mercedes to debut 'Macarena' wing in Abu Dhabi](https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/) 
+- [Max Verstappen and Kelly Piquet expecting their second child together](https://www.the-race.com/extra/max-verstappen-and-kelly-piquet-expecting-their-second-child-together/) 
+- [Cadillac hits back at Wolff's attack on team sale prospect](https://www.the-race.com/business/cadillac-hits-back-at-wolffs-attack-on-team-sale-prospect/) 
+- [Five things at stake at F1's season-ending Abu Dhabi GP](https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/) 
+- [The new F1 silly season V8 move has triggered](https://www.the-race.com/formula-1/f1-big-2030-engine-silly-season-what-you-need-to-know/) 
+- [Verstappen to tackle Daytona 24 Hours before 2027 F1 season](https://www.the-race.com/gt/max-verstappen-daytona-24-hours-before-2027-f1-season/) 
 
 ## motorsport
 
-- [Will Kimi Antonelli and Max Verstappen form an F1 dream team on the Nordschleife? "Why not"](https://www.motorsport.com/f1/news/will-kimi-antonelli-and-max-verstappen-form-an-f1-dream-team-on-the-nordschleife-why-not/10879798/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [The one thing Max Verstappen and Red Bull want to understand about Mercedes' dominance](https://www.motorsport.com/f1/news/the-one-thing-max-verstappen-and-red-bull-want-to-understand-about-mercedes-dominance/10879817/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Nico Rosberg reveals how Toto Wolff, Niki Lauda reacted to his shock F1 exit](https://www.motorsport.com/f1/news/nico-rosberg-reveals-how-toto-wolff-niki-lauda-reacted-to-his-shock-f1-exit/10879571/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [How Kimi Antonelli can match Lewis Hamilton Mercedes F1 record in Abu Dhabi](https://www.motorsport.com/f1/news/kimi-antonelli-can-match-lewis-hamiltons-mercedes-record-in-abu-dhabi/10879645/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [McLaren apologises to Lando Norris for Qatar start issue: “Should never happen twice”](https://www.motorsport.com/f1/news/mclaren-apologises-to-lando-norris-for-qatar-start-issue-should-never-happen-twice/10879394/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Alex Albon marries long-term partner Lily Muni He: "Lifetime contract signed"](https://www.motorsport.com/f1/news/alex-albon-marries-long-term-partner-lily-muni-he-lifetime-contract-signed/10879761/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Report: Max Verstappen to compete in Rolex 24 at Daytona](https://www.motorsport.com/imsa/news/report-max-verstappen-to-compete-in-rolex-24-at-daytona/10879741/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Lewis Hamilton suggests Qatar F1 track changes: "Either that or we don't race here"](https://www.motorsport.com/f1/news/lewis-hamilton-suggests-qatar-f1-track-changes-either-that-or-we-dont-race-here/10879581/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [F1 Abu Dhabi GP 2026: start time, schedule and how to watch](https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-start-time-schedule-how-to-watch/10879708/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [F1 Abu Dhabi GP 2026: UK times, schedule and how to watch](https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-2026-uk-times-schedule-how-to-watch/10879706/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- ["I hate batteries" – Why Lando Norris doesn't even need the simulator to know F1 2027 will be better](https://www.motorsport.com/f1/news/i-hate-batteries-why-lando-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880210/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Charles Leclerc keeps his Ferrari discussions "inside" after Lewis Hamilton reveals intra-team plan](https://www.motorsport.com/f1/news/charles-leclerc-keeps-his-ferrari-discussions-inside-after-lewis-hamilton-reveals-intra-team-plan/10880189/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [George Russell 'bottom of the cycle' after incredibly bruising F1 2026](https://www.motorsport.com/f1/news/george-russell-bottom-of-the-cycle-after-incredibly-bruising-f1-2026/10880183/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [George Russell responds to FIA president's controversial Qatar GP comment](https://www.motorsport.com/f1/news/george-russell-responds-to-controversial-fia-president-f1-qatar-gp-comment/10880169/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Kimi Antonelli eyes 2028 Nürburgring outing with Max Verstappen after Toto Wolff's green light](https://www.motorsport.com/f1/news/kimi-antonelli-eyes-2028-nurburgring-outing-with-max-verstappen-after-toto-wolffs-green-light/10880149/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen names the main challenge of racing in the Daytona 24 Hours](https://www.motorsport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880099/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Nico Rosberg: Ferrari needs Mercedes-style driver rules after "entertaining" intra-team battles](https://www.motorsport.com/f1/news/rosberg-tells-fred-vasseur-to-copy-mercedes-code-of-conduct-after-labeling-ferraris-driver-war-very/10879854/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Alex Albon hopes for future Daytona 24 Hours entry as he reveals 2024 deal fell through](https://www.motorsport.com/f1/news/alex-albon-hopes-for-future-daytona-24-hours-entry-as-he-reveals-2024-deal-fell-through/10880135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Colton Herta will not be Cadillac reserve driver in F1 2027](https://www.motorsport.com/f1/news/colton-herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880116/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen confirms final F1 race with Gianpiero Lambiase: "But our friendship will remain"](https://www.motorsport.com/f1/news/max-verstappen-confirms-final-f1-race-with-gianpiero-lambiase-but-our-friendship-will-remain/10880104/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Alex Albon shares first details of wedding to Lily Muni He](https://www.motorsport.com/f1/news/alex-albon-shares-first-details-of-wedding-to-lily-muni-he/10880108/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lewis Hamilton reveals he gave Ferrari a "plan" on how to manage his battles with Charles Leclerc](https://www.motorsport.com/f1/news/lewis-hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-charles-leclerc/10880093/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen responds to Dale Earnhardt Jr's Daytona praise: "I just want to have fun"](https://www.motorsport.com/f1/news/max-verstappen-responds-to-dale-earnhardt-jrs-daytona-praise-i-just-want-to-have-fun/10880097/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen reflects on Gianpiero Lambiase relationship ahead of Abu Dhabi farewell race](https://www.motorsport.com/f1/news/max-verstappen-reflects-on-four-titles-with-gianpiero-lambiase-ahead-of-abu-dhabi-farewell-race/10880095/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Cadillac: Toto Wolff speculation on potential sale is "unnecessary noise"](https://www.motorsport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880077/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lewis Hamilton responds to Nico Rosberg $360,000 Mercedes bill claim](https://www.motorsport.com/f1/news/lewis-hamilton-responds-to-nico-rosberg-360000-mercedes-bill-claim/10880069/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lance Stroll set to contest F1 Abu Dhabi GP despite recent injury](https://www.motorsport.com/f1/news/lance-stroll-set-to-contest-f1-abu-dhabi-gp-despite-recent-injury/10880050/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Martin Brundle: Toto Wolff "still bears the scars" after halting Mercedes early Qatar GP fight](https://www.motorsport.com/f1/news/brundle-says-toto-wolff-still-bears-the-scars-after-halting-mercedes-early-qatar-gp-fight/10879661/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen and Kelly Piquet announce second child together ahead of F1 Abu Dhabi GP](https://www.motorsport.com/f1/news/max-verstappen-and-kelly-piquet-announce-second-child-together-ahead-of-f1-abu-dhabi-gp/10880048/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Toto Wolff says Qatar travel risk matched France: "Have to trust" F1 and FIA](https://www.motorsport.com/f1/news/toto-wolff-says-qatar-travel-risk-matched-france-as-he-backs-f1-and-fia-over-middle-east-finale/10879657/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Nico Rosberg recalls "super painful" $360,000 2016 crash bill and Toto Wolff's furious reaction](https://www.motorsport.com/f1/news/nico-rosberg-reveals-360000-email-bill-for-2016-barcelona-crash-and-the-only-time-toto-wolff-lost-h/10879864/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Mercedes to run split-spec W17s in Abu Dhabi to evaluate Sepang upgrade](https://www.motorsport.com/f1/news/mercedes-to-run-split-spec-w17s-in-abu-dhabi-to-evaluate-sepang-upgrade/10880031/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Colton Herta absent from F1 Abu Dhabi post-season test](https://www.motorsport.com/f1/news/colton-herta-absent-from-f1-abu-dhabi-post-season-test/10880017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Dale Earnhardt Jr. compares Verstappen at Rolex 24 to Dale Sr. running it: "Maybe even bigger than that"](https://www.motorsport.com/imsa/news/dale-earnhardt-jr-compares-verstappen-at-rolex-24-to-dale-sr-running-it-maybe-even-bigger-than-that/10879956/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Red Bull to use Abu Dhabi GP as key indicator for F1 2027 development](https://www.motorsport.com/f1/news/red-bull-to-use-abu-dhabi-gp-as-important-indicator-for-f1-2027-development/10879875/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Five things to look out for at F1's Abu Dhabi GP](https://www.motorsport.com/f1/news/five-things-to-look-out-for-at-f1s-abu-dhabi-gp/10879931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Official: Max Verstappen to race in Daytona 24 Hours with surprise Mercedes team](https://www.motorsport.com/imsa/news/max-verstappen-confirms-daytona-24-hours-entry-with-surprise-mercedes-team/10879908/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
 
 ## team-mercedes
 
-- [What is the weather forecast for the 2026 abu dhabi gp](https://www.mercedesamgf1.com/news/what-is-the-weather-forecast-for-the-2026-abu-dhabi-gp) 
-- [Petronas tech series episode 4 capability](https://www.mercedesamgf1.com/news/petronas-tech-series-episode-4-capability) 
-- [What are the tyre options for the 2026 abu dhabi gp](https://www.mercedesamgf1.com/news/what-are-the-tyre-options-for-the-2026-abu-dhabi-gp) 
+- [Play make your 2026 abu dhabi gp predictions](https://www.mercedesamgf1.com/news/play-make-your-2026-abu-dhabi-gp-predictions) 
+- [Still more to learn totos abu dhabi gp preview](https://www.mercedesamgf1.com/news/still-more-to-learn-totos-abu-dhabi-gp-preview) 
 
 ## team-williams
 
-- [The 20 circuits that have hosted formula 1 season finales](https://www.williamsf1.com/articles/d874a256-ccf5-4685-9e05-634765c5f63d/the-20-circuits-that-have-hosted-formula-1-season-finales) 
-- [Los 20 circuitos que han albergado la ultima carrera de una temporada de formula 1](https://www.williamsf1.com/articles/fd7e91b4-b2ef-4b53-9d39-265d43dd42da/los-20-circuitos-que-han-albergado-la-ultima-carrera-de-una-temporada-de-formula-1) 
-- [A que hora se apaga el semaforo edicion del gp de abu dabi](https://www.williamsf1.com/articles/42ba5ed7-556a-4c7f-8c95-37cda40fefec/a-que-hora-se-apaga-el-semaforo-edicion-del-gp-de-abu-dabi) 
-- [What time is lights out abu dhabi gp edition](https://www.williamsf1.com/articles/46b6a970-8874-4bf7-af43-d69448cfb617/what-time-is-lights-out-abu-dhabi-gp-edition) 
-
-## team-redbull
-
-- [Time attack challenge](https://www.redbullracing.com/int-en/time-attack-challenge) 
-
-## team-alpine
-
-- [Presentation du grand prix dabou dhabi de formule 1](https://media.alpinecars.com/presentation-du-grand-prix-dabou-dhabi-de-formule-1-2026/) 
-- [2026 formula one abu dhabi grand prix preview](https://media.alpinecars.com/2026-formula-one-abu-dhabi-grand-prix-preview/) 
+- [Alex and carlos ready to close out 2026 in abu dhabi](https://www.williamsf1.com/articles/3f46aa76-ac0e-4578-8a01-690bd43d4871/alex-and-carlos-ready-to-close-out-2026-in-abu-dhabi) 
+- [Alex y carlos listos para cerrar 2026 en abu dabi](https://www.williamsf1.com/articles/f9a91172-2507-4616-ac40-e923dbcc4ce4/alex-y-carlos-listos-para-cerrar-2026-en-abu-dabi) 
+- [Informe tecnico abu dabi](https://www.williamsf1.com/articles/5dd7c2bb-a096-4b2c-ba69-170758a66d6f/informe-tecnico-abu-dabi) 
+- [Technical brief abu dhabi](https://www.williamsf1.com/articles/16457184-7aaf-4137-95e5-6b9b7d8ad708/technical-brief-abu-dhabi) 
+- [From the grid to grove bidding open on budds x williams auction](https://www.williamsf1.com/articles/434d42fd-a885-4bf7-8c4c-48cf00391dcf/from-the-grid-to-grove-bidding-open-on-budds-x-williams-auction) 
+- [Detras de la placa abu dabi](https://www.williamsf1.com/articles/69aef6c7-7af4-41a9-a5ae-6982289b88cb/detras-de-la-placa-abu-dabi-2026) 
+- [Behind the badge abu dhabi](https://www.williamsf1.com/articles/c92dba01-f61c-4a90-b89f-2e8429dfd2c9/behind-the-badge-abu-dhabi-2026) 
 
 > 由 collect.py 自动生成。PDF 原文在 archive/日期/ 下。
