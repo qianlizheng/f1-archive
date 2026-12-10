@@ -1,28 +1,40 @@
-# F1 素材摘要 · 2026-12-09 18:52
+# F1 素材摘要 · 2026-12-10 10:47
 
 
 ## fia-news
 
-- [FIA President H.E. Mohammed Ben Sulayem Meets with the Mayor of Shanghai, Mr. Zhu Zhongming, as the City Hosts the FIA General Assemblies & Awards](https://www.fia.com/news/fia-president-he-mohammed-ben-sulayem-meets-mayor-shanghai-mr-zhu-zhongming-city-hosts-fia) 
+- [Victory for a Carbon-Neutral Future | CO2-Neutrale Zukunft Receives the 2026 FIA Founding Members’ Club Heritage Cup](https://www.fia.com/news/victory-carbon-neutral-future-co2-neutrale-zukunft-receives-2026-fia-founding-members-club) 
+- [Bringing Motor Sport History to Life | Historic Minardi Day Awarded 2026 FIA Founding Members’ Club Promotion Cup](https://www.fia.com/news/bringing-motor-sport-history-life-historic-minardi-day-awarded-2026-fia-founding-members-club) 
 
 ## f1-latest
 
-- [Perez and Bottas reflect on Cadillac ‘journey’ in first year](https://www.formula1.com/en/latest/article/its-been-a-journey-perez-and-bottas-reflect-on-first-season-for-cadillac-and-the-big-step-expected-in-2027.5WTJlgIWNkzg2h5kNFzMqf) 
+- [The 5 drivers who could win the 2027 F1 title](https://www.formula1.com/en/latest/article/the-5-drivers-who-are-most-likely-to-win-the-2027-drivers-championship-title.BBvUisfb8HFKFWhVIDk20) 
+- [Lawson ‘didn’t like’ that contract delay was ‘dragged out’](https://www.formula1.com/en/latest/article/i-didnt-like-that-it-was-dragged-out-lawson-questioned-whether-they-were-waiting-for-me-to-fail-amid-contract-delay.T6MsllHnxPkWRFAVlxQjL) 
+- [Official race start times for 2027 F1 season confirmed](https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G) 
 
 ## the-race
 
-- [FIA pushing for General Motors to take Cadillac F1 majority share](https://www.the-race.com/formula-1/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share/) 
-- [Why MotoGP 'most definitely' wants an F1-like cost cap](https://www.the-race.com/motogp/why-motogp-most-definitely-wants-an-f1-like-cost-cap/) 
-- [The great irony in Verstappen's F1 2026 hatred](https://www.the-race.com/formula-1/max-verstappen-f1-2026-mastery-irony-hate-red-bull/) 
+- [Ex-F1 technical director launches new V10 racing series](https://www.the-race.com/business/ex-f1-technical-director-launches-new-v10-racing-series/) 
+- [FIA pushing for General Motors to take Cadillac F1 majority share](https://www.the-race.com/business/fia-pushing-for-general-motors-to-take-cadillac-f1-majority-share/) 
 
 ## motorsport
 
-- [Lewis Hamilton: Abu Dhabi GP "a good showing" that I and Charles Leclerc can race cleanly](https://www.motorsport.com/f1/news/f1-abu-dhabi-gp-a-good-showing-that-lewis-hamilton-and-charles-leclerc-can-race-cleanly/10881625/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Jolyon Palmer: Charles Leclerc must reclaim Ferrari momentum after Lewis Hamilton resurgence](https://www.motorsport.com/f1/news/jolyon-palmer-says-charles-leclerc-must-reclaim-ferrari-momentum-after-lewis-hamiltons-2026-resurge/10881539/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [F1 pundit doubts any other driver could have pulled off Max Verstappen’s Abu Dhabi win](https://www.motorsport.com/f1/news/james-hinchcliffe-doubts-any-other-f1-driver-could-have-replicated-max-verstappens-abu-dhabi-victory/10881537/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Oscar Piastri to McLaren engineer in untelevised radio: “Get me in front”](https://www.motorsport.com/f1/news/oscar-piastri-to-mclaren-engineer-in-untelevised-radio-get-me-in-front/10881792/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Mika Hakkinen’s daughter Ella joins McLaren for 2027 F1 Academy season](https://www.motorsport.com/f1/news/mika-hakkinens-daughter-ella-joins-mclaren-for-2027-f1-academy-season/10881794/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lewis Hamilton’s untelevised Abu Dhabi radio messages revealed as VSC cost him 14 seconds](https://www.motorsport.com/f1/news/lewis-hamiltons-untelevised-abu-dhabi-radio-what-the-hell-as-ferrari-strategy-cost-him-14-seconds/10881796/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Elon Musk doubles down on Lewis Hamilton row: “Where are they starving, bro?”](https://www.motorsport.com/f1/news/elon-musk-doubles-down-on-lewis-hamilton-row-where-are-they-starving-bro/10881805/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- ["Stop telling me useless shit": Oscar Piastri's Abu Dhabi radio exchanges revealed](https://www.motorsport.com/f1/news/oscar-piastri-abu-dhabi-radio-exchanges-revealed/10881728/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [FIA sets date for McLaren's right of review on Lando Norris F1 Abu Dhabi GP penalty](https://www.motorsport.com/f1/news/fia-sets-date-for-mclarens-right-of-review/10881848/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [What gives Fernando Alonso cause for optimism in 2027?](https://www.motorsport.com/f1/news/what-gives-fernando-alonso-cause-for-optimism-in-2027/10881819/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Max Verstappen unveils Rolex 24 at Daytona livery](https://www.motorsport.com/imsa/news/max-verstappen-unveils-daytona-24-hours-livery/10881827/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [George Russell buoyed by late form in F1 2026 – even if results don't show](https://www.motorsport.com/f1/news/george-russell-buoyed-by-late-form-in-f1-2026-even-if-results-dont-show/10881756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [All F1 2027 race start times in full](https://www.motorsport.com/f1/news/f1-2027-race-start-times-in-full/10881745/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Gianpiero Lambiase reveals private apology to Max Verstappen before Abu Dhabi GP](https://www.motorsport.com/f1/news/gianpiero-lambiase-reveals-private-apology-to-max-verstappen-before-their-final-f1-race-together/10881487/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
 
 ## team-williams
 
-- [In photos post season testing captured](https://www.williamsf1.com/articles/d3596a06-992b-4658-8f4f-592080f24089/in-photos-post-season-testing-captured) 
+- [Quickfire with klara kowalczyk](https://www.williamsf1.com/articles/3e391635-bcc3-4ff1-9c04-de0d7f7d735d/quickfire-with-klara-kowalczyk) 
+- [Klara kowalczyk se incorpora a la academia de pilotos del equipo williams de f1 para debutar en](https://www.williamsf1.com/articles/28aab875-65df-46a5-aed8-0be0619dbfde/klara-kowalczyk-se-incorpora-a-la-academia-de-pilotos-del-equipo-williams-de-f1-para-debutar-en) 
+- [Klara kowalczyk joins williams f1 team driver academy for british f4 debut](https://www.williamsf1.com/articles/411b9586-31cf-48bf-b670-4fefc08821cc/klara-kowalczyk-joins-williams-f1-team-driver-academy-for-british-f4-debut) 
 
 > 由 collect.py 自动生成。PDF 原文在 archive/日期/ 下。
