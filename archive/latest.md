@@ -1,45 +1,53 @@
-# F1 素材摘要 · 2026-12-15 12:51
+# F1 素材摘要 · 2026-12-16 11:37
 
 
 ## f1-latest
 
-- [6 Winners and 5 Losers from the 2026 season](https://www.formula1.com/en/latest/article/6-winners-and-5-losers-from-the-2026-season.5C8YlmN4RRldKvBjSfVpjt) 
-- [Why Vasseur has walked away from Ferrari on his own terms](https://www.formula1.com/en/latest/article/analysis-why-vasseur-has-decided-to-walk-away-from-ferrari-on-his-own-terms.3qMCaRCX9s8FMyjfWcCww8) 
-- [The key moments of Vasseur’s stint as Ferrari team boss](https://www.formula1.com/en/latest/article/timeline-the-key-moments-of-vasseurs-stint-as-ferrari-team-boss.6ikRrdum3n7hHK64L8B3W4) 
-- [The statistics from Vasseur’s four-season reign at Ferrari](https://www.formula1.com/en/latest/article/in-numbers-the-statistics-from-vasseurs-four-season-reign-as-ferrari-team-principal.2y7Z9myfK0hLR9zUk4I8Pu) 
-- [VOTE: Choose your favourite race of the 2026 Formula 1 season](https://www.formula1.com/en/latest/article/vote-choose-your-favourite-race-of-the-2026-formula-1-season.4a7oIJIq0RiqyfUrrTH5pr) 
-- [Ferrari chairman John Elkann reacts to Vasseur’s departure](https://www.formula1.com/en/latest/article/ferrari-chairman-john-elkann-reacts-to-vasseurs-departure.3EHfjUFbQjrn30M8obOEfi) 
-- [Ferrari announce shock resignation of Vasseur as team boss](https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw) 
+- [Which drivers made the overall 2026 Power Rankings list?](https://www.formula1.com/en/latest/article/power-rankings-who-did-our-judges-rate-as-the-best-driver-of-2026.2WwUH8w58veCle7IYChIuM) 
+- [Remembering Hazel Chapman, F1’s pioneering female team owner](https://www.formula1.com/en/latest/article/she-wasnt-scared-of-anything-remembering-hazel-chapman-f1s-pioneering-female-team-owner.6hOIYXtr6Cpv7iZcKbtEk2) 
+- [Red Bull confirm departure of Lambiase as new structure announced](https://www.formula1.com/en/latest/article/red-bull-confirm-departure-of-verstappens-race-engineer-lambiase-as-new-racing-structure-announced.2vRviEoMAm2XpxZmGMkEQH) 
+- [Williams announce 2027 season launch and livery reveal date](https://www.formula1.com/en/latest/article/williams-announce-2027-season-launch-and-livery-reveal-date.LNfEmk6vVetEm3hsBmtfK) 
+- [Hamilton shares heartfelt reaction as Vasseur leaves Ferrari](https://www.formula1.com/en/latest/article/sharing-this-chapter-has-meant-a-lot-hamilton-shares-heartfelt-reaction-as-vasseur-leaves-ferrari.2dPD1GIhromY2zogaUtYtJ) 
+- [How Antonelli’s season compares to other young champions'](https://www.formula1.com/en/latest/article/in-numbers-how-antonellis-title-winning-season-compares-to-the-other-youngest-world-champions.7vH5emPpdMZZLJhNOkY8aD) 
+- [2026 has been ‘toughest’ season as Williams boss – Vowles](https://www.formula1.com/en/latest/article/vowles-concedes-2026-has-been-toughest-season-as-williams-boss-after-shocking-year.6hQ0oe7Q2Sf4h9b9jlRDvU) 
 
 ## the-race
 
-- [The options Ferrari has to replace Vasseur](https://www.the-race.com/formula-1/the-options-ferrari-has-to-replace-fred-vasseur/) 
-- [What Vasseur exit bombshell means for Ferrari](https://www.the-race.com/formula-1/fred-vasseur-f1-exit-bombshell-what-it-means-ferrari/) 
-- [Our verdict on Vasseur's sudden Ferrari F1 exit](https://www.the-race.com/formula-1/our-verdict-on-fred-vasseur-sudden-ferrari-f1-exit/) 
-- [Vasseur resigns as Ferrari team principal](https://www.the-race.com/formula-1/vasseur-resigns-as-ferrari-team-principal/) 
-- ['I was told I'd be an F1 driver' - Dunne's wild path to F2 title](https://www.the-race.com/formula-1/i-was-told-id-be-an-f1-driver-dunnes-wild-path-to-f2-title/) 
+- [Red Bull finally reveals Lambiase exit plans](https://www.the-race.com/formula-1/red-bull-finally-reveals-lambiase-exit-plans/) 
+- [Why the leaked F1 Barbie doll is so contentious](https://www.the-race.com/extra/why-the-leaked-f1-barbie-doll-is-so-contentious/) 
+- [Two more key Cadillac F1 leaders depart](https://www.the-race.com/formula-1/two-more-key-cadillac-f1-leaders-depart-hynes-symonds/) 
+- [What Ducati gains by raiding Aprilia for its Marquez replacement](https://www.the-race.com/motogp/what-ducati-gains-by-raiding-aprilia-for-its-marquez-replacement/) 
 
 ## motorsport
 
-- [Laurent Mekies shares timeline update on Red Bull’s new wind tunnel](https://www.motorsport.com/f1/news/red-bulls-new-wind-tunnel-wont-be-ready-until-deep-into-2027-says-mekies/10882788/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Andrea Stella credits Oscar Piastri's self-work for consistent late-season podiums](https://www.motorsport.com/f1/news/stella-on-piastri-we-got-the-oscar-that-we-knew/10882802/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Max Verstappen reveals F1 retirement mindset after Marc Marquez's shock MotoGP exit](https://www.motorsport.com/f1/news/max-verstappen-on-f1-retirement-will-know-when-its-the-right-time/10882822/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Lewis Hamilton and Charles Leclerc clashes a factor in Fred Vasseur's Ferrari exit, says F1 pundit](https://www.motorsport.com/f1/news/lewis-hamilton-and-charles-leclerc-clashes-a-factor-in-fred-vasseurs-ferrari-exit-says-f1-pundit/10882808/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [How Rafael Nadal helped Isack Hadjar understand his competitive F1 mindset](https://www.motorsport.com/f1/news/isack-hadjar-admits-hes-more-addicted-to-competition-than-driving-an-f1-car-inspired-by-rafael-nadal/10882102/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal?](https://www.motorsport.com/f1/news/who-could-be-the-candidates-to-replace-fred-vasseur-as-ferrari-f1-team-principal/10882752/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Why Fred Vasseur’s exit alone won’t change Ferrari’s fortunes in F1](https://www.motorsport.com/f1/news/why-fred-vasseurs-exit-alone-wont-change-ferraris-fortunes-in-f1/10882744/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [What Fred Vasseur said about 2027 and Lewis Hamilton before Ferrari resignation](https://www.motorsport.com/f1/news/what-fred-vasseur-said-about-2027-and-lewis-hamilton-before-ferrari-resignation/10882725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Did Fred Vasseur really make Ferrari better than his predecessors?](https://www.motorsport.com/f1/news/did-fred-vasseur-really-make-ferrari-better-than-his-predecessors/10882720/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Kim Kardashian addresses Martin Brundle Monaco GP encounter and Kimi Antonelli towel controversy](https://www.motorsport.com/f1/news/kim-kardashian-addresses-martin-brundle-monaco-gp-encounter-and-kimi-antonelli-towel-controversy/10882718/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down](https://www.motorsport.com/f1/news/ferrari-to-name-fred-vasseurs-successor-before-2027-season-as-team-principal-steps-down/10882697/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Fred Vasseur resigns from Ferrari F1 team principal role](https://www.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882691/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Kimi Antonelli’s record-breaking F1 season in numbers](https://www.motorsport.com/f1/news/kimi-antonelli-record-breaking-campaign-in-numbers/10882026/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Jacques Villeneuve: Fred Vasseur was powerless in Lewis Hamilton and Charles Leclerc clashes](https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Martin Brundle: Lewis Hamilton holds a unilateral 2028 Ferrari option despite Fred Vasseur exit](https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Cadillac F1 overhaul continues as Marc Hynes and Pat Symonds leave](https://www.motorsport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883049/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lewis Hamilton, Charles Leclerc react to Fred Vasseur’s Ferrari F1 exit](https://www.motorsport.com/f1/news/lewis-hamilton-reacts-to-fred-vasseurs-ferrari-f1-exit/10882986/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [McLaren reveals Gianpiero Lambiase’s start date](https://www.motorsport.com/f1/news/lambiases-mclaren-start-date-revealed/10883019/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Williams chooses 50th anniversary for 2027 season launch date](https://www.motorsport.com/f1/news/williams-chooses-50th-anniversary-for-2027-season-launch-date/10883001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lando Norris reveals how F1 title eased his self-doubt: "My lows are not as low"](https://www.motorsport.com/f1/news/lando-norris-reveals-how-f1-title-boosted-his-confidence-my-lows-are-not-as-low-/10882977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Toto Wolff: F1 2027 should be "much easier" for George Russell now Kimi Antonelli is champion](https://www.motorsport.com/f1/news/toto-wolff-f1-2027-should-be-much-easier-for-george-russell-now-kimi-antonelli-is-champion/10882931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Toto Wolff: 2018 is when I first believed Kimi Antonelli could win an F1 world title](https://www.motorsport.com/f1/news/toto-wolff-2018-is-when-i-first-believed-kimi-antonelli-could-win-an-f1-world-title/10882818/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Isack Hadjar dismisses breakthrough season pride after painful F1 Abu Dhabi GP](https://www.motorsport.com/f1/news/hadjar-not-much-pride-after-abu-dhabi-despite-his-first-pole/10882779/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Which top team lost the most laps to reliability in 2026?](https://www.motorsport.com/f1/news/which-top-team-lost-the-most-laps-to-reliability-in-2026/10882872/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+
+## team-mercedes
+
+- [Watch toto wolff a season to remember nu silver arrows radio show episode 13](https://www.mercedesamgf1.com/news/watch-toto-wolff-a-season-to-remember-nu-silver-arrows-radio-show-episode-13) 
+
+## team-astonmartin
+
+- [Aston martin aramco esports drivers reflect on 2026 british f4 esports championship](https://www.astonmartinf1.com/en-GB/news/esports/aston-martin-aramco-esports-drivers-reflect-on-2026-british-f4-esports-championship) 
 
 ## team-williams
 
-- [Gana un jersey navideno gracias a grid games](https://www.williamsf1.com/articles/6ce225a3-fe88-4be9-87fb-932c59e29272/gana-un-jersey-navideno-gracias-a-grid-games) 
-- [Win a christmas jumper thanks to grid games](https://www.williamsf1.com/articles/9212fa33-b36e-4378-aa48-652881da9c83/win-a-christmas-jumper-thanks-to-grid-games) 
-- [Vote for your favourite photo of the 2026 season](https://www.williamsf1.com/articles/7efe52ed-3028-4ec1-825c-abd7df1ea434/vote-for-your-favourite-photo-of-the-2026-season) 
-- [Vota por tu foto favorita de la temporada](https://www.williamsf1.com/articles/a2a9ac3c-39c6-4cd4-b55e-f083578985e0/vota-por-tu-foto-favorita-de-la-temporada-2026) 
+- [Atlassian williams f1 team anuncia la fecha de presentacion de la decoracion de su monoplaza](https://www.williamsf1.com/articles/80d94489-5ac4-4c93-af19-fd43c3630233/atlassian-williams-f1-team-anuncia-la-fecha-de-presentacion-de-la-decoracion-de-su-monoplaza) 
+- [1977 what was the world like when williams first hit the track](https://www.williamsf1.com/articles/dd1e0ba6-78b7-4e9a-bb29-cb923128340e/1977-what-was-the-world-like-when-williams-first-hit-the-track) 
+- [Atlassian williams f1 team reveals livery launch date for 50th anniversary year](https://www.williamsf1.com/articles/0d311ea3-d619-4e47-99b5-e292c1a69990/atlassian-williams-f1-team-reveals-livery-launch-date-for-50th-anniversary-year) 
+
+## team-audi
+
+- [Audi gives assessment of its first formula 1 season](https://www.audi.com/en/media-releases/audi-gives-assessment-of-its-first-formula-1-season-18654) 
 
 > 由 collect.py 自动生成。PDF 原文在 archive/日期/ 下。
