@@ -1,27 +1,28 @@
-# F1 素材摘要 · 2026-12-16 23:15
+# F1 素材摘要 · 2026-12-17 06:59
 
+
+## fia-news
+
+- [MOMENTOUS DEAL SECURES LONG-TERM FUTURE FOR FIA RALLY-RAID WORLD CHAMPIONSHIP](https://www.fia.com/news/momentous-deal-secures-long-term-future-fia-rally-raid-world-championship) 
 
 ## f1-latest
 
-- [LEGO continue with Kosterman for 2027 F1 ACADEMY season](https://www.formula1.com/en/latest/article/lego-continue-with-esmee-kosterman-for-2027-f1-academy-season.37oZ5GeAt8yiUgZgkQ0JaQ) 
-- [QUIZ: 10 questions on Kimi Antonelli’s title-winning season](https://www.formula1.com/en/latest/article/quiz-how-much-can-you-remember-about-kimi-antonellis-title-winning-season.1qqQIIS1JIgAUk01zupx2Q) 
-- [2026 F1 Allwyn Global Community Award Champion crowned](https://www.formula1.com/en/latest/article/la-tablee-des-chefs-crowned-the-2026-f1-allwyn-global-community-award-champion.ctK916zwI87X2TX70v7W0) 
-- [Leclerc pays tribute to Vasseur following resignation](https://www.formula1.com/en/latest/article/you-have-always-believed-in-me-leclerc-pays-tribute-to-vasseur-following-resignation.3akXh1JbZFh2dHrKp99k0j) 
-- [A letter from Formula 1 President & CEO Stefano Domenicali](https://www.formula1.com/en/latest/article/a-letter-to-f1-fans-from-formula-1-president-and-ceo-stefano-domenicali.3430NGHu37FWLFcKLKe58K) 
+- [Ferrari reveal launch date and name of 2027 challenger](https://www.formula1.com/en/latest/article/ferrari-ceo-benedetto-vigna-reveals-launch-date-and-name-of-2027-challenger.1NgILRLBj14c3CQuhAiMQk) 
+- [Ferrari name key qualities required for new Team Principal](https://www.formula1.com/en/latest/article/ferrari-name-key-qualities-required-for-new-team-principal.3em0QYxwGAoJ9fRkTkANBe) 
+- [Why Antonelli felt his first win unlocked a new level](https://www.formula1.com/en/latest/article/it-was-a-big-relief-why-antonelli-felt-his-first-win-was-like-unlocking-a-new-video-game-level.3Q2AYUIWDAmXXuRTp3f8M2) 
+- [F1 fashion picks for the Christmas wardrobe wish list](https://www.formula1.com/en/latest/article/from-racing-jackets-to-everyday-essentials-whats-on-a-fashion-experts-f1-christmas-wish-list.68HU7E72p63e49f1YyaYjH) 
+- [The ultimate F1 Christmas gift guide for 2026](https://www.formula1.com/en/latest/article/the-ultimate-f1-gift-guide-for-2026-the-best-christmas-presents-for-every-type-of-fan.2KNzqLefQm5nd2cpS1SFUD) 
 
 ## the-race
 
-- [US government ends investigation into Cadillac F1 owner's firms](https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/) 
-- [Every 2026 F1 driver ranked from worst to best](https://www.the-race.com/formula-1/every-2026-f1-driver-ranked-worst-best/) 
+- [What we learned from Ferrari's first post-Vasseur event](https://www.the-race.com/formula-1/ferrari-fred-vasseur-exit-year-end-event-benedetto-vigna/) 
 
 ## motorsport
 
-- [Karun Chandhok reveals his "favourite" for Fred Vasseur replacement at Ferrari](https://www.motorsport.com/f1/news/karun-chandhok-backs-massimo-rivola-for-ferrari-job-citing-past-fernando-alonso-praise-over-le-mans/10882959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Toto Wolff dislikes team orders: “That shines a shadow onto a championship”](https://www.motorsport.com/f1/news/toto-wolff-doesnt-like-team-orders-that-shines-a-shadow-onto-a-championship/10883152/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Why Ferrari's deficit in F1 is not just about power](https://www.motorsport.com/f1/news/why-ferraris-deficit-in-f1-is-not-just-about-power/10883135/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-
-## team-redbull
-
-- [Oracle red bull racing new racing structure](https://www.redbullracing.com/int-en/oracle-red-bull-racing-new-racing-structure-2027) 
+- [Ferrari CEO explains Fred Vasseur's exit as F1 team boss](https://www.motorsport.com/f1/news/ferrari-ceo-explains-fred-vasseurs-exit-as-f1-team-boss/10883328/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [What Ferrari wants in its next F1 team boss: "We need leadership, not big names"](https://www.motorsport.com/f1/news/what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883320/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Ferrari reveals name and launch date for 2027 F1 car](https://www.motorsport.com/f1/news/ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883299/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Cadillac F1 owners cleared from criminal investigation in United States](https://www.motorsport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883309/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lando Norris: Mercedes will remain the team to beat in F1 2027](https://www.motorsport.com/f1/news/lando-norris-mercedes-will-remain-team-to-beat-in-f1-2027/10883061/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
 
 > 由 collect.py 自动生成。PDF 原文在 archive/日期/ 下。
