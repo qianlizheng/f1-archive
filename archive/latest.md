@@ -1,19 +1,23 @@
-# F1 素材摘要 · 2026-12-24 19:19
+# F1 素材摘要 · 2026-12-25 02:35
 
 
-## the-race
+## f1-latest
 
-- [What finally ended second Red Bull team's historic underachievement](https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/) 
-- [Every GP2/F2 champion ranked from worst to best](https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/) 
+- [Audi’s best and worst moments from 2026](https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6) 
+- [Jolyon Palmer hands out his awards after a dramatic 2026 season](https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr) 
 
 ## motorsport
 
-- [Charles Leclerc’s Maranello move gets a reality check from Guenther Steiner](https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [Max Verstappen and Gianpiero Lambiase revisit Red Bull’s decisive 2021 Abu Dhabi finale](https://www.motorsport.com/f1/news/lambiase-had-given-up-all-hope-in-abu-dhabi-2021/10883603/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
-- [What Formula 1 teams are still allowed to do between Christmas and New Year](https://www.motorsport.com/f1/news/what-formula-1-teams-are-still-allowed-to-do-between-christmas-and-new-year/10884716/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Lewis Hamilton gives cheeky response when Las Vegas fans held out cash](https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Red Bull rivals “did well politically” to get F1 engine upgrades, says Bernie Collins](https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [F1 2026 Recap - Debutant Cadillac stalls after respectable debut](https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first](https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement](https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Karun Chandhok praises Isack Hadjar’s qualifying pace but questions his Sunday form](https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
+- [Why Haas's seventh place tells only half the story of its 2026 season](https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=www) 
 
-## team-redbull
+## team-williams
 
-- [Most memorable race starts](https://www.redbullracing.com/int-en/most-memorable-race-starts) 
+- [In photos behind the scenes of f1 s secret santa](https://www.williamsf1.com/articles/404e6eb9-cfcb-4ce6-8cb2-1a6d1b3378a2/in-photos-behind-the-scenes-of-f1-s-secret-santa) 
 
 > 由 collect.py 自动生成。PDF 原文在 archive/日期/ 下。
